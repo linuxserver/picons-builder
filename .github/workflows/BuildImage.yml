@@ -9,7 +9,7 @@ jobs:
   picons_builder:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: linuxserver/github-workflows/.github/actions/checkout@v1
       - name: Build image
         run: |
           docker build --no-cache -t ghcr.io/linuxserver/picons-builder:latest .

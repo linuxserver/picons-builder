@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM ghcr.io/linuxserver/baseimage-alpine:3.22 AS builder
+FROM ghcr.io/linuxserver/baseimage-alpine:3.25 AS builder
 
 COPY root/ /
 
@@ -15,6 +15,7 @@ RUN \
     librsvg \
     pngquant \
     rsvg-convert \
+    sed \
     tar \
     util-linux && \
   mkdir -p \
